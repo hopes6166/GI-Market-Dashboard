@@ -97,8 +97,8 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
       <button type="button" data-lang="vi" aria-pressed="false"><span class="vn-flag">VI</span>Tiếng Việt</button>
     </div>
   </div>
-  <p class="vn-lead t-vi" id="lead">Năm <b data-draw="kv" data-source="kpi" data-field="year" data-row="0" data-fmt="raw">—</b>, phí bảo hiểm gốc toàn thị trường đạt <b data-draw="kv" data-source="kpi" data-field="dwp" data-row="0" data-fmt="n0">—</b> tỷ đồng<span class="g-yes"> (tăng trưởng <b data-draw="kv" data-source="kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b> so với năm trước)</span>. <b data-draw="kv" data-source="rank_tbl" data-field="company" data-row="0" data-fmt="raw">—</b> dẫn đầu với <b data-draw="kv" data-source="rank_tbl" data-field="share" data-row="0" data-fmt="p1">—</b> thị phần; tỷ lệ bồi thường gốc toàn thị trường là <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b>.</p>
-  <p class="vn-lead t-en" id="lead-en">In <b data-draw="kv" data-source="kpi" data-field="year" data-row="0" data-fmt="raw">—</b>, market direct premium reached VND <b data-draw="kv" data-source="kpi" data-field="dwp" data-row="0" data-fmt="n0">—</b> bn<span class="g-yes"> (growth of <b data-draw="kv" data-source="kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b> year on year)</span>. <b data-draw="kv" data-source="rank_tbl" data-field="company" data-row="0" data-fmt="raw">—</b> leads with a <b data-draw="kv" data-source="rank_tbl" data-field="share" data-row="0" data-fmt="p1">—</b> market share; the market direct loss ratio is <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b>.</p>
+  <p class="vn-lead t-vi" id="lead">Năm <b data-draw="kv" data-source="kpi" data-field="year" data-row="0" data-fmt="raw">—</b>, phí bảo hiểm gốc toàn thị trường đạt <b data-draw="kv" data-source="kpi" data-field="dwp" data-row="0" data-fmt="n0">—</b> tỷ đồng<span class="g-yes"> (tăng trưởng <b data-draw="kv" data-source="kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b> so với năm trước)</span>. <b data-draw="kv" data-source="rank_tbl" data-field="company" data-row="0" data-fmt="raw">—</b> dẫn đầu với <b data-draw="kv" data-source="rank_tbl" data-field="share" data-row="0" data-fmt="p1">—</b> thị phần; tỷ lệ bồi thường thực chi gốc toàn thị trường là <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b>.</p>
+  <p class="vn-lead t-en" id="lead-en">In <b data-draw="kv" data-source="kpi" data-field="year" data-row="0" data-fmt="raw">—</b>, market direct premium reached VND <b data-draw="kv" data-source="kpi" data-field="dwp" data-row="0" data-fmt="n0">—</b> bn<span class="g-yes"> (growth of <b data-draw="kv" data-source="kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b> year on year)</span>. <b data-draw="kv" data-source="rank_tbl" data-field="company" data-row="0" data-fmt="raw">—</b> leads with a <b data-draw="kv" data-source="rank_tbl" data-field="share" data-row="0" data-fmt="p1">—</b> market share; the market direct paid loss ratio is <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b>.</p>
   <span data-draw="g_toggle"></span>
 
   <div class="vn-bar" id="filters">
@@ -112,6 +112,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <button class="vn-tab" role="tab" data-tab="nghiep-vu" aria-selected="false"><span class="t-vi">Nghiệp vụ</span><span class="t-en">Lines of business</span></button>
     <button class="vn-tab" role="tab" data-tab="boi-thuong" aria-selected="false"><span class="t-vi">Bồi thường</span><span class="t-en">Claims</span></button>
     <button class="vn-tab" role="tab" data-tab="tai-bao-hiem" aria-selected="false"><span class="t-vi">Tái bảo hiểm</span><span class="t-en">Reinsurance</span></button>
+    <button class="vn-tab" role="tab" data-tab="hieu-qua" aria-selected="false"><span class="t-vi">Hiệu quả kinh doanh</span><span class="t-en">Performance</span></button>
     <button class="vn-tab" role="tab" data-tab="doanh-nghiep" aria-selected="false"><span class="t-vi">Hồ sơ doanh nghiệp</span><span class="t-en">Insurer profile</span></button>
   </nav>
 
@@ -119,7 +120,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div class="vn-cards">
       <div class="vn-card" id="card-dwp"><h3><span class="t-vi">Phí bảo hiểm gốc</span><span class="t-en">Direct premium</span></h3><div><span class="vn-big" data-draw="kv" data-source="kpi" data-field="dwp" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span> <b data-draw="kv" data-source="kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b></div></div>
       <div class="vn-card" id="card-nwp"><h3><span class="t-vi">Phí giữ lại</span><span class="t-en">Net premium</span></h3><div><span class="vn-big" data-draw="kv" data-source="kpi" data-field="nwp" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span> <b data-draw="kv" data-source="kpi" data-field="retention" data-row="0" data-fmt="p1">—</b> <span class="t-vi">phí gốc + nhận tái</span><span class="t-en">of gross written premium</span></div></div>
-      <div class="vn-card" id="card-claims"><h3><span class="t-vi">Bồi thường gốc</span><span class="t-en">Direct claims</span></h3><div><span class="vn-big" data-draw="kv" data-source="kpi" data-field="dc" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tỷ lệ bồi thường gốc</span><span class="t-en">Direct loss ratio</span> <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b></div></div>
+      <div class="vn-card" id="card-claims"><h3><span class="t-vi">Bồi thường gốc</span><span class="t-en">Direct claims</span></h3><div><span class="vn-big" data-draw="kv" data-source="kpi" data-field="dc" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tỷ lệ bồi thường thực chi gốc</span><span class="t-en">Direct paid loss ratio</span> <b data-draw="kv" data-source="kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</b></div></div>
       <div class="vn-card" id="card-cr5"><h3><span class="t-vi">Thị phần 5 DN lớn nhất (CR5)</span><span class="t-en">Top-5 market share (CR5)</span></h3><div><span class="vn-big" data-draw="kv" data-source="kpi" data-field="cr5" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub">HHI <b data-draw="kv" data-source="kpi" data-field="hhi" data-row="0" data-fmt="n0">—</b> · <b data-draw="kv" data-source="kpi" data-field="companies" data-row="0" data-fmt="n0">—</b> <span class="t-vi">doanh nghiệp</span><span class="t-en">insurers</span></div></div>
     </div>
     <div class="vn-block" id="trend">
@@ -156,9 +157,9 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     </div>
     <div class="vn-block" id="ranking">
       <h2><span class="t-vi">Bảng xếp hạng</span><span class="t-en">Ranking table</span></h2>
-      <p class="vn-note"><span class="t-vi">Phí, phí giữ lại: tỷ đồng. Thay đổi thị phần: điểm %. Tỷ lệ BT gốc = bồi thường gốc / phí gốc (thực chi).</span><span class="t-en">Premium figures in VND bn. Share change in percentage points. Direct loss ratio = direct claims paid / direct premium.</span></p>
+      <p class="vn-note"><span class="t-vi">Phí, phí giữ lại: tỷ đồng. Thay đổi thị phần: điểm %. Tỷ lệ BT thực chi gốc = bồi thường gốc / phí gốc (thực chi). Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Premium figures in VND bn. Share change in percentage points. Direct paid loss ratio = direct claims paid / direct premium. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
       <div class="vn-tw"><table class="vn-t" data-source="rank_tbl" data-row-key="company">
-        <thead><tr><th data-field="rank">#</th><th class="l" data-field="company"><span class="t-vi">Doanh nghiệp</span><span class="t-en">Insurer</span></th><th class="l" data-field="nhom"><span class="t-vi">Nhóm</span><span class="t-en">Group</span></th><th data-field="dwp"><span class="t-vi">Phí gốc</span><span class="t-en">Direct premium</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="share_chg"><span class="t-vi">± thị phần</span><span class="t-en">± share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="rank_prev"><span class="t-vi"># năm trước</span><span class="t-en">Prior rank</span></th><th data-field="nwp"><span class="t-vi">Phí giữ lại</span><span class="t-en">Net premium</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT gốc</span><span class="t-en">Direct LR</span></th></tr></thead>
+        <thead><tr><th data-field="rank">#</th><th class="l" data-field="company"><span class="t-vi">Doanh nghiệp</span><span class="t-en">Insurer</span></th><th class="l" data-field="nhom"><span class="t-vi">Nhóm</span><span class="t-en">Group</span></th><th data-field="dwp"><span class="t-vi">Phí gốc</span><span class="t-en">Direct premium</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="share_chg"><span class="t-vi">± thị phần</span><span class="t-en">± share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="rank_prev"><span class="t-vi"># năm trước</span><span class="t-en">Prior rank</span></th><th data-field="nwp"><span class="t-vi">Phí giữ lại</span><span class="t-en">Net premium</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT thực chi gốc</span><span class="t-en">Direct paid LR</span></th></tr></thead>
         <tbody data-draw="rank_rows"></tbody>
       </table></div>
     </div>
@@ -169,7 +170,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div class="vn-cards">
       <div class="vn-card" id="lcard-dwp"><h3><span class="t-vi">Phí gốc của nghiệp vụ</span><span class="t-en">Line direct premium</span></h3><div><span class="vn-big" data-draw="kv" data-source="line_kpi" data-field="dwp" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span> <b data-draw="kv" data-source="line_kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b></div></div>
       <div class="vn-card" id="lcard-share"><h3><span class="t-vi">Tỷ trọng trong thị trường</span><span class="t-en">Share of market</span></h3><div><span class="vn-big" data-draw="kv" data-source="line_kpi" data-field="share" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">của tổng phí gốc</span><span class="t-en">of total direct premium</span></div></div>
-      <div class="vn-card" id="lcard-lr"><h3><span class="t-vi">Tỷ lệ bồi thường gốc</span><span class="t-en">Direct loss ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="line_kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Giữ lại:</span><span class="t-en">Net:</span> <b data-draw="kv" data-source="line_kpi" data-field="lr_net" data-row="0" data-fmt="p1">—</b></div></div>
+      <div class="vn-card" id="lcard-lr"><h3><span class="t-vi">Tỷ lệ bồi thường thực chi gốc</span><span class="t-en">Direct paid loss ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="line_kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Giữ lại:</span><span class="t-en">Net:</span> <b data-draw="kv" data-source="line_kpi" data-field="lr_net" data-row="0" data-fmt="p1">—</b></div></div>
       <div class="vn-card" id="lcard-ret"><h3><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="line_kpi" data-field="retention" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">phí giữ lại / phí gốc + nhận tái</span><span class="t-en">net premium / gross written premium</span></div></div>
     </div>
     <div class="vn-grid">
@@ -187,7 +188,7 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <div class="vn-block" id="line-table">
       <h2><span class="t-vi">Xếp hạng trong nghiệp vụ</span><span class="t-en">Ranking within the line</span></h2>
       <div class="vn-tw"><table class="vn-t" data-source="line_rank" data-row-key="company">
-        <thead><tr><th data-field="rank">#</th><th class="l" data-field="company"><span class="t-vi">Doanh nghiệp</span><span class="t-en">Insurer</span></th><th data-field="dwp"><span class="t-vi">Phí gốc (tỷ)</span><span class="t-en">Direct premium (bn)</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT gốc</span><span class="t-en">Direct LR</span></th><th data-field="lr_net"><span class="t-vi">Tỷ lệ BT giữ lại</span><span class="t-en">Net LR</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th></tr></thead>
+        <thead><tr><th data-field="rank">#</th><th class="l" data-field="company"><span class="t-vi">Doanh nghiệp</span><span class="t-en">Insurer</span></th><th data-field="dwp"><span class="t-vi">Phí gốc (tỷ)</span><span class="t-en">Direct premium (bn)</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT thực chi gốc</span><span class="t-en">Direct paid LR</span></th><th data-field="lr_net"><span class="t-vi">Tỷ lệ BT thực chi giữ lại</span><span class="t-en">Net paid LR</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th></tr></thead>
         <tbody data-draw="line_rows"></tbody>
       </table></div>
     </div>
@@ -196,19 +197,19 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
   <section class="vn-sec" id="boi-thuong" hidden>
     <div class="vn-grid">
       <div class="vn-block" id="lr-line">
-        <h2><span class="t-vi">Tỷ lệ bồi thường gốc theo nghiệp vụ</span><span class="t-en">Direct loss ratio by line</span></h2>
-        <p class="vn-note"><span class="t-vi">Bồi thường gốc / phí gốc, năm đang chọn (cơ sở thực chi).</span><span class="t-en">Direct claims paid / direct premium, selected year.</span></p>
+        <h2><span class="t-vi">Tỷ lệ bồi thường thực chi gốc theo nghiệp vụ</span><span class="t-en">Direct paid loss ratio by line</span></h2>
+        <p class="vn-note"><span class="t-vi">Bồi thường gốc / phí gốc, năm đang chọn (cơ sở thực chi). Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Direct claims paid / direct premium, selected year. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
         <div class="vn-chart" data-draw="c_lr_line" data-source="line_year"></div>
       </div>
       <div class="vn-block" id="scatter">
-        <h2><span class="t-vi">Thị phần và tỷ lệ bồi thường gốc</span><span class="t-en">Market share vs direct loss ratio</span></h2>
-        <p class="vn-note"><span class="t-vi">Mỗi điểm là một doanh nghiệp; kích thước theo phí gốc. Đường đứt = trung bình thị trường.</span><span class="t-en">Each dot is an insurer, sized by direct premium. Dashed line = market average.</span></p>
+        <h2><span class="t-vi">Thị phần và tỷ lệ bồi thường thực chi gốc</span><span class="t-en">Market share vs direct paid loss ratio</span></h2>
+        <p class="vn-note"><span class="t-vi">Mỗi điểm là một doanh nghiệp; kích thước theo phí gốc. Đường đứt = trung bình thị trường. Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Each dot is an insurer, sized by direct premium. Dashed line = market average. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
         <div class="vn-chart" data-draw="c_scatter" data-source="rank_tbl kpi"></div>
       </div>
     </div>
     <div class="vn-block" id="heatmap">
-      <h2><span class="t-vi">Tỷ lệ bồi thường gốc: doanh nghiệp × nghiệp vụ</span><span class="t-en">Direct loss ratio: insurer × line</span></h2>
-      <p class="vn-note"><span class="t-vi">Năm đang chọn, %. Ô xám = phí gốc dưới 5 tỷ đồng (tỷ lệ dễ dao động); ô trống = không khai thác.</span><span class="t-en">Selected year, %. Grey = direct premium under VND 5 bn (volatile ratio); blank = not written.</span></p>
+      <h2><span class="t-vi">Tỷ lệ bồi thường thực chi gốc: doanh nghiệp × nghiệp vụ</span><span class="t-en">Direct paid loss ratio: insurer × line</span></h2>
+      <p class="vn-note"><span class="t-vi">Năm đang chọn, %. Ô xám = phí gốc dưới 5 tỷ đồng (tỷ lệ dễ dao động); ô trống = không khai thác. Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Selected year, %. Grey = direct premium under VND 5 bn (volatile ratio); blank = not written. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
       <div class="vn-chart" data-draw="c_heat" data-source="heat rank_tbl lines"></div>
       <div class="vn-legend"><span><i class="vn-sw" style="background: color-mix(in srgb, var(--color-ok) 40%, var(--color-panel))"></i><span class="t-vi">dưới 40%</span><span class="t-en">under 40%</span></span><span><i class="vn-sw" style="background: color-mix(in srgb, var(--color-warn) 40%, var(--color-panel))"></i>40–60%</span><span><i class="vn-sw" style="background: color-mix(in srgb, var(--color-bad) 55%, var(--color-panel))"></i><span class="t-vi">từ 60%</span><span class="t-en">60% and above</span></span></div>
     </div>
@@ -252,18 +253,58 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     </div>
   </section>
 
+  <section class="vn-sec" id="hieu-qua" hidden>
+    <p class="vn-note perf-none" hidden><span class="t-vi">Số liệu báo cáo tài chính chỉ có các năm 2022–2025. Hãy chọn một năm trong khoảng này.</span><span class="t-en">Financial-statement data is available for 2022–2025 only. Please pick a year in that range.</span></p>
+    <div class="perf-body">
+    <span data-draw="perf_none"></span>
+    <div class="vn-cards">
+      <div class="vn-card" id="pf-cor"><h3><span class="t-vi">Combined ratio toàn thị trường</span><span class="t-en">Market combined ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="perf_kpi" data-field="combined" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Tổn thất</span><span class="t-en">Loss</span> <b data-draw="kv" data-source="perf_kpi" data-field="loss_ratio" data-row="0" data-fmt="p1">—</b> · <span class="t-vi">Hoa hồng</span><span class="t-en">Commission</span> <b data-draw="kv" data-source="perf_kpi" data-field="comm_ratio" data-row="0" data-fmt="p1">—</b> · <span class="t-vi">Chi phí</span><span class="t-en">Expense</span> <b data-draw="kv" data-source="perf_kpi" data-field="me_ratio" data-row="0" data-fmt="p1">—</b></div></div>
+      <div class="vn-card" id="pf-pbt"><h3><span class="t-vi">Lợi nhuận trước thuế</span><span class="t-en">Profit before tax</span></h3><div><span class="vn-big" data-draw="kv" data-source="perf_kpi" data-field="pbt" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Lợi nhuận ròng</span><span class="t-en">Net income</span> <b data-draw="kv" data-source="perf_kpi" data-field="net_income" data-row="0" data-fmt="n0">—</b> <span class="t-vi">tỷ</span><span class="t-en">bn</span></div></div>
+      <div class="vn-card" id="pf-roe"><h3>ROE</h3><div><span class="vn-big" data-draw="kv" data-source="perf_kpi" data-field="roe" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Lợi nhuận ròng / vốn chủ sở hữu cuối năm</span><span class="t-en">Net income / year-end equity</span></div></div>
+      <div class="vn-card" id="pf-cov"><h3><span class="t-vi">Độ phủ số liệu</span><span class="t-en">Data coverage</span></h3><div><span class="vn-big" data-draw="kv" data-source="perf_kpi" data-field="n" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">doanh nghiệp</span><span class="t-en">insurers</span></span></div><div class="vn-sub"><span class="t-vi">chiếm</span><span class="t-en">covering</span> <b data-draw="kv" data-source="perf_kpi" data-field="coverage" data-row="0" data-fmt="p1">—</b> <span class="t-vi">phí giữ lại toàn thị trường</span><span class="t-en">of market net premium</span></div></div>
+    </div>
+      <div class="vn-block" id="perf-trend">
+        <h2><span class="t-vi">Combined ratio toàn thị trường, 2022–2025</span><span class="t-en">Market combined ratio, 2022–2025</span></h2>
+        <p class="vn-note"><span class="t-vi">Cộng các DN có đủ số liệu. Trên 100% (đường đứt) = lỗ từ hoạt động bảo hiểm trước thu nhập đầu tư.</span><span class="t-en">Insurers with full data combined. Above 100% (dashed line) = underwriting loss before investment income.</span></p>
+        <div class="vn-chart" data-draw="c_perf_trend" data-source="perf_mkt"></div>
+      </div>
+      <div class="vn-block" id="perf-peers">
+        <h2><span class="t-vi">So sánh với nhóm</span><span class="t-en">Peer comparison</span></h2>
+        <p class="vn-note"><span class="t-vi">Năm đang chọn; tỷ lệ tính trên phí thực hưởng.</span><span class="t-en">Selected year; ratios on net earned premium.</span></p>
+        <div class="vn-tw"><table class="vn-t" data-source="perf_peer" data-row-key="entity">
+          <thead><tr><th class="l"><span class="t-vi">Đơn vị</span><span class="t-en">Entity</span></th><th><span class="t-vi">Số DN</span><span class="t-en">Insurers</span></th><th><span class="t-vi">Tổn thất</span><span class="t-en">Loss</span></th><th><span class="t-vi">Hoa hồng</span><span class="t-en">Comm.</span></th><th><span class="t-vi">Chi phí</span><span class="t-en">Expense</span></th><th>Combined</th><th><span class="t-vi">LNTT</span><span class="t-en">PBT</span></th><th><span class="t-vi">LN ròng</span><span class="t-en">Net inc.</span></th><th>ROE</th></tr></thead>
+          <tbody data-draw="perf_peer_rows"></tbody>
+        </table></div>
+      </div>
+    <div class="vn-block" id="perf-cos">
+      <h2><span class="t-vi">Combined ratio theo doanh nghiệp</span><span class="t-en">Combined ratio by insurer</span></h2>
+      <p class="vn-note"><span class="t-vi">Năm đang chọn, xếp từ thấp đến cao. Hoa hồng âm = thu hoa hồng nhượng tái lớn hơn chi hoa hồng. Trục cắt ở −60% và 200%; giá trị đầy đủ ở bảng bên dưới.</span><span class="t-en">Selected year, lowest to highest. Negative commission = reinsurance commission received exceeds commission paid. Axis clipped at −60% and 200%; full values in the table below.</span></p>
+      <div class="vn-chart" data-draw="c_perf_cos" data-source="perf_tbl"></div>
+    </div>
+    <div class="vn-block" id="perf-table">
+      <h2><span class="t-vi">Chỉ tiêu tài chính theo doanh nghiệp</span><span class="t-en">Financial indicators by insurer</span></h2>
+      <p class="vn-note"><span class="t-vi">Tỷ đồng. Tỷ lệ tổn thất = bồi thường thực phát sinh thuộc TNGL / phí thực hưởng (cơ sở incurred, khác tỷ lệ thực chi ở các tab khác); hoa hồng và chi phí quản lý cũng chia cho phí thực hưởng. Combined = tổng ba tỷ lệ. ROE = LN ròng / vốn chủ cuối năm.</span><span class="t-en">VND bn. Loss ratio = net claims incurred / net earned premium (incurred basis, unlike the paid ratios elsewhere); commission and management expense are also divided by NEP. Combined = sum of the three. ROE = net income / year-end equity.</span></p>
+      <div class="vn-tw"><table class="vn-t" data-source="perf_tbl" data-row-key="company">
+        <thead><tr><th class="l"><span class="t-vi">Doanh nghiệp</span><span class="t-en">Insurer</span></th><th><span class="t-vi">Phí thực hưởng</span><span class="t-en">NEP</span></th><th><span class="t-vi">Tổn thất</span><span class="t-en">Loss</span></th><th><span class="t-vi">Hoa hồng</span><span class="t-en">Comm.</span></th><th><span class="t-vi">Chi phí</span><span class="t-en">Expense</span></th><th>Combined</th><th><span class="t-vi">LNTT</span><span class="t-en">PBT</span></th><th><span class="t-vi">LN ròng</span><span class="t-en">Net inc.</span></th><th>ROE</th></tr></thead>
+        <tbody data-draw="perf_rows"></tbody>
+      </table></div>
+      <p class="vn-note"><span class="t-vi">Nguồn: báo cáo tài chính công bố, do phòng ban khác của công ty tổng hợp (file Vietnam Market Data 2025). Một số DN thiếu số liệu một vài chỉ tiêu.</span><span class="t-en">Source: published financial statements, compiled by another company department (Vietnam Market Data 2025). Some insurers lack certain items.</span></p>
+    </div>
+    </div>
+  </section>
+
   <section class="vn-sec" id="doanh-nghiep" hidden>
     <div class="vn-cards">
       <div class="vn-card" id="pcard-rank"><h3><span class="t-vi">Thứ hạng phí gốc</span><span class="t-en">Rank by direct premium</span></h3><div><span class="vn-big" data-draw="kv" data-source="profile_kpi" data-field="rank" data-row="0" data-fmt="n0">—</span></div><div class="vn-sub"><span class="t-vi">Thị phần</span><span class="t-en">Market share</span> <b data-draw="kv" data-source="profile_kpi" data-field="share" data-row="0" data-fmt="p1">—</b></div></div>
       <div class="vn-card" id="pcard-dwp"><h3><span class="t-vi">Phí bảo hiểm gốc</span><span class="t-en">Direct premium</span></h3><div><span class="vn-big" data-draw="kv" data-source="profile_kpi" data-field="dwp" data-row="0" data-fmt="n0">—</span><span class="vn-unit"><span class="t-vi">tỷ đồng</span><span class="t-en">VND bn</span></span></div><div class="vn-sub"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span> <b data-draw="kv" data-source="profile_kpi" data-field="growth" data-row="0" data-fmt="sp1" data-good="up">—</b></div></div>
-      <div class="vn-card" id="pcard-lr"><h3><span class="t-vi">Tỷ lệ bồi thường gốc</span><span class="t-en">Direct loss ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="profile_kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Giữ lại:</span><span class="t-en">Net:</span> <b data-draw="kv" data-source="profile_kpi" data-field="lr_net" data-row="0" data-fmt="p1">—</b></div></div>
+      <div class="vn-card" id="pcard-lr"><h3><span class="t-vi">Tỷ lệ bồi thường thực chi gốc</span><span class="t-en">Direct paid loss ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="profile_kpi" data-field="lr_direct" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Giữ lại:</span><span class="t-en">Net:</span> <b data-draw="kv" data-source="profile_kpi" data-field="lr_net" data-row="0" data-fmt="p1">—</b></div></div>
       <div class="vn-card" id="pcard-ret"><h3><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention ratio</span></h3><div><span class="vn-big" data-draw="kv" data-source="profile_kpi" data-field="retention" data-row="0" data-fmt="p1">—</span></div><div class="vn-sub"><span class="t-vi">Phí giữ lại</span><span class="t-en">Net premium</span> <b data-draw="kv" data-source="profile_kpi" data-field="nwp" data-row="0" data-fmt="n0">—</b> <span class="t-vi">tỷ</span><span class="t-en">bn</span></div></div>
     </div>
     <div class="vn-block" id="peers">
       <h2><span class="t-vi">So sánh với nhóm</span><span class="t-en">Peer comparison</span></h2>
-      <p class="vn-note"><span class="t-vi">Năm đang chọn. Nhóm Nhật: UIC, Tokio Marine (TMIV), MSIG. Nhóm FDI: doanh nghiệp vốn nước ngoài.</span><span class="t-en">Selected year. Japanese group: UIC, Tokio Marine (TMIV), MSIG. FDI group: foreign-owned insurers.</span></p>
+      <p class="vn-note"><span class="t-vi">Năm đang chọn. Nhóm Nhật: UIC, Tokio Marine (TMIV), MSIG. Nhóm FDI: doanh nghiệp vốn nước ngoài. Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Selected year. Japanese group: UIC, Tokio Marine (TMIV), MSIG. FDI group: foreign-owned insurers. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
       <div class="vn-tw"><table class="vn-t" data-source="peer_cmp" data-row-key="entity">
-        <thead><tr><th class="l" data-field="entity"><span class="t-vi">Đơn vị</span><span class="t-en">Entity</span></th><th data-field="dwp"><span class="t-vi">Phí gốc (tỷ)</span><span class="t-en">Direct premium (bn)</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT gốc</span><span class="t-en">Direct LR</span></th><th data-field="lr_net"><span class="t-vi">Tỷ lệ BT giữ lại</span><span class="t-en">Net LR</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th></tr></thead>
+        <thead><tr><th class="l" data-field="entity"><span class="t-vi">Đơn vị</span><span class="t-en">Entity</span></th><th data-field="dwp"><span class="t-vi">Phí gốc (tỷ)</span><span class="t-en">Direct premium (bn)</span></th><th data-field="share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="growth"><span class="t-vi">Tăng trưởng</span><span class="t-en">Growth</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT thực chi gốc</span><span class="t-en">Direct paid LR</span></th><th data-field="lr_net"><span class="t-vi">Tỷ lệ BT thực chi giữ lại</span><span class="t-en">Net paid LR</span></th><th data-field="retention"><span class="t-vi">Tỷ lệ giữ lại</span><span class="t-en">Retention</span></th></tr></thead>
         <tbody data-draw="peer_rows"></tbody>
       </table></div>
     </div>
@@ -281,9 +322,9 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     </div>
     <div class="vn-block" id="prof-mix">
       <h2><span class="t-vi">Cơ cấu nghiệp vụ và vị thế trong từng nghiệp vụ</span><span class="t-en">Business mix and position by line</span></h2>
-      <p class="vn-note"><span class="t-vi">Năm đang chọn. Phí gốc tính bằng tỷ đồng.</span><span class="t-en">Selected year. Direct premium in VND bn.</span></p>
+      <p class="vn-note"><span class="t-vi">Năm đang chọn. Phí gốc tính bằng tỷ đồng. Cơ sở thực chi: thường thấp ở DN tăng trưởng doanh thu cao, cao ở DN doanh thu sụt giảm.</span><span class="t-en">Selected year. Direct premium in VND bn. Paid basis: tends to be low for fast-growing insurers and high for insurers with shrinking premium.</span></p>
       <div class="vn-tw"><table class="vn-t" data-source="profile_mix" data-row-key="line_code">
-        <thead><tr><th class="l" data-field="line_name"><span class="t-vi">Nghiệp vụ</span><span class="t-en">Line</span></th><th data-field="dwp"><span class="t-vi">Phí gốc</span><span class="t-en">Direct premium</span></th><th data-field="mix"><span class="t-vi">Tỷ trọng</span><span class="t-en">Mix</span></th><th data-field="line_share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="line_rank"><span class="t-vi">Hạng</span><span class="t-en">Rank</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT gốc</span><span class="t-en">Direct LR</span></th><th data-field="mkt_lr_direct"><span class="t-vi">BT gốc thị trường</span><span class="t-en">Market direct LR</span></th></tr></thead>
+        <thead><tr><th class="l" data-field="line_name"><span class="t-vi">Nghiệp vụ</span><span class="t-en">Line</span></th><th data-field="dwp"><span class="t-vi">Phí gốc</span><span class="t-en">Direct premium</span></th><th data-field="mix"><span class="t-vi">Tỷ trọng</span><span class="t-en">Mix</span></th><th data-field="line_share"><span class="t-vi">Thị phần</span><span class="t-en">Share</span></th><th data-field="line_rank"><span class="t-vi">Hạng</span><span class="t-en">Rank</span></th><th data-field="lr_direct"><span class="t-vi">Tỷ lệ BT thực chi gốc</span><span class="t-en">Direct paid LR</span></th><th data-field="mkt_lr_direct"><span class="t-vi">BT thực chi gốc thị trường</span><span class="t-en">Market direct paid LR</span></th></tr></thead>
         <tbody data-draw="mix_rows"></tbody>
       </table></div>
     </div>
@@ -302,19 +343,21 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <ul class="t-vi">
       <li>Nguồn: bộ báo cáo số liệu 12 tháng thị trường bảo hiểm phi nhân thọ các năm 2013–2025. Đơn vị: tỷ đồng.</li>
       <li>Phí gốc: phí bảo hiểm gốc. Phí giữ lại: phí thuộc trách nhiệm giữ lại = phí gốc + nhận tái − nhượng tái (2013–2016 là “phí thực thu”, đã trừ giảm/hoàn phí).</li>
-      <li>Tỷ lệ bồi thường gốc và giữ lại tính theo số thực chi. Tỷ lệ thực phát sinh (có dự phòng) chỉ có cấp toàn thị trường từ 2020.</li>
+      <li>Tỷ lệ bồi thường thực chi (paid loss ratio) = bồi thường đã chi trong năm ÷ phí khai thác trong năm (gốc: bồi thường gốc ÷ phí gốc; giữ lại: bồi thường giữ lại ÷ phí giữ lại). Tỷ lệ này thường <b>thấp ở doanh nghiệp tăng trưởng doanh thu cao</b> (phí mới chưa kịp phát sinh bồi thường) và <b>cao ở doanh nghiệp doanh thu sụt giảm</b> (vẫn đang chi bồi thường cho các hợp đồng cũ với quy mô lớn hơn). Tỷ lệ thực phát sinh (có trích lập dự phòng, phản ánh sát hơn) chỉ có cấp toàn thị trường từ 2020.</li>
       <li>2013–2016 phí gốc chưa trừ giảm/hoàn phí; từ 2017 đã trừ sẵn.</li>
       <li>Phân loại nghiệp vụ thay đổi: 2013 cháy nổ gồm cả mọi rủi ro tài sản; Sức khỏe 2013 gồm tai nạn con người; “Thiệt hại kinh doanh” thay bằng “Thiệt hại khác” từ 2023.</li>
-      <li>Nghiệp vụ Bảo lãnh không có số liệu chi tiết theo doanh nghiệp 2015–2022, nên tổng theo nghiệp vụ các năm này thấp hơn tổng thị trường 10–47 tỷ đồng.</li>
+      <li>IAV không có biểu Bảo lãnh theo doanh nghiệp 2015–2022; số liệu các năm này suy ra từ tổng doanh nghiệp trừ các nghiệp vụ chi tiết (chủ yếu Bảo lãnh Seoul, BIC). Năm 2021 IAV xếp phí của Bảo lãnh Seoul vào Nông nghiệp, đã chuyển về Bảo lãnh.</li>
+      <li>Tỷ lệ bồi thường thực phát sinh 2025: báo cáo IAV in lệch dòng ở cột tổn thất thuộc trách nhiệm giữ lại; đã tính lại = bồi thường giữ lại + tăng/giảm dự phòng bồi thường.</li>
       <li>Tên doanh nghiệp đã gộp về tên hiện hành: ACE → Chubb, VNI → DBV, Groupama → TIC (Tasco), Xuân Thành → BH LP Bank, BVTM → TMIV, HVI → BHV.</li>
     </ul>
     <ul class="t-en">
       <li>Source: annual (12-month) non-life insurance market statistics, 2013–2025. Unit: VND billion.</li>
       <li>Direct premium: direct written premium. Net premium: premium retained = direct + assumed − ceded (2013–2016: “net premium collected”, after premium refunds).</li>
-      <li>Direct and net loss ratios use claims paid. Incurred loss ratios (including reserve changes) exist only at market level from 2020.</li>
+      <li>Paid loss ratio = claims paid in the year ÷ premium written in the year (direct: direct claims paid ÷ direct premium; net: net claims paid ÷ net premium). It tends to be <b>low for fast-growing insurers</b> (new premium has not yet generated claims) and <b>high for insurers with shrinking premium</b> (claims are still being paid on earlier, larger books). Incurred loss ratios (including reserve changes, a closer measure) exist only at market level from 2020.</li>
       <li>2013–2016 direct premium is before refunds; from 2017 it is reported net of refunds.</li>
       <li>Line definitions changed: in 2013 fire includes property all risks and health includes personal accident; “Business interruption” was replaced by “Other damage” from 2023.</li>
-      <li>Guarantee insurance has no insurer-level detail for 2015–2022, so line totals in those years are VND 10–47 bn below the market total.</li>
+      <li>IAV has no insurer-level guarantee table for 2015–2022; these figures are derived as the insurer total minus its detailed lines (mainly Bảo lãnh Seoul and BIC). In 2021 IAV filed Bảo lãnh Seoul under agriculture; it is moved back to guarantee.</li>
+      <li>2025 net incurred loss ratios: the IAV report misaligns rows in the net incurred column; recalculated as net claims paid + change in claims reserve.</li>
       <li>Insurers are shown under current names: ACE → Chubb, VNI → DBV, Groupama → TIC (Tasco), Xuân Thành → BH LP Bank, BVTM → TMIV, HVI → BHV.</li>
     </ul>
   </details>
@@ -1136,6 +1179,7 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2014,UIC,FIRE_COMP,77813,77813,6131,71682,11440,697,10743
 2014,VASS,FIRE_COMP,4365,4385,3319,1066,36,36,0
 2014,VBI,FIRE_COMP,9067,9067,5759,3066,2147,2147,0
+2014,Bảo Việt,GUARANTEE,0,0,0,0,0,-3480,0
 2014,AAA,HEALTH,230038,230038,228989,0,7677,7686,0
 2014,ABIC,HEALTH,415129,415137,415023,0,84519,84599,0
 2014,AIG,HEALTH,127090,127194,119287,5423,30851,28687,2164
@@ -1435,6 +1479,7 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2015,UIC,FIRE_COMP,97068,97068,550,95551,132700,0,132700
 2015,VASS,FIRE_COMP,5285,5285,1856,3429,0,0,0
 2015,VBI,FIRE_COMP,23103,23337,1364,21185,4698,2373,2325
+2015,Bảo lãnh Seoul,GUARANTEE,9830,9830,9830,0,0,0,0
 2015,AAA,HEALTH,55596,55596,55596,0,4532,4532,0
 2015,ABIC,HEALTH,562552,562552,562552,0,119107,119107,0
 2015,AIG,HEALTH,141618,142832,128490,14342,53531,46498,7033
@@ -1737,6 +1782,7 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2016,UIC,FIRE_COMP,126902,126902,9794,117108,12617,1874,10743
 2016,VASS,FIRE_COMP,6585,6585,3209,3376,39,14,25
 2016,VBI,FIRE_COMP,42548,42832,12571,29323,3558,7792,1483
+2016,Bảo lãnh Seoul,GUARANTEE,27200,27200,26732,0,29234,0,0
 2016,AAA,HEALTH,80899,80899,80822,0,6957,6957,0
 2016,ABIC,HEALTH,796198,796198,794419,1779,169135,168751,384
 2016,AIG,HEALTH,133631,134368,115768,14880,44926,38660,6266
@@ -2045,6 +2091,9 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2017,UIC,FIRE_COMP,163022,163022,13851,149171,0,0,0
 2017,VASS,FIRE_COMP,6977,6977,2215,4762,427,411,16
 2017,VBI,FIRE_COMP,64757,64865,33187,31678,2934,1134,1800
+2017,BIC,GUARANTEE,2728,2728,2665,63,0,0,0
+2017,Bảo lãnh Seoul,GUARANTEE,25243,25243,25243,0,436,136,0
+2017,PJICO,GUARANTEE,77,1017,1017,0,0,0,0
 2017,AAA,HEALTH,38901,38901,38901,0,599,599,0
 2017,ABIC,HEALTH,894310,894310,894308,2,209231,209194,37
 2017,AIG,HEALTH,82998,82998,78457,4541,47648,45294,2354
@@ -2348,6 +2397,8 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2018,UIC,FIRE_COMP,161613,161613,6608,155005,0,0,0
 2018,VASS,FIRE_COMP,7837,7837,3743,4094,53,27,26
 2018,VBI,FIRE_COMP,146895,146931,94815,52116,2620,1083,1537
+2018,BIC,GUARANTEE,1553,1553,1553,0,0,0,0
+2018,Bảo lãnh Seoul,GUARANTEE,45375,45375,45108,267,7612,5842,0
 2018,AAA,HEALTH,37188,37188,37188,0,5982,5982,0
 2018,ABIC,HEALTH,1019928,1019928,1019927,1,227682,227682,0
 2018,AIG,HEALTH,81154,81154,77084,4070,22054,22035,19
@@ -2649,6 +2700,8 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2019,UIC,FIRE_COMP,253368,253368,23939,229429,0,0,0
 2019,VASS,FIRE_COMP,10912,10912,4969,5943,15,-176,189
 2019,VBI,FIRE_COMP,137889,137889,120366,17523,6078,5592,486
+2019,BIC,GUARANTEE,709,709,709,0,0,0,0
+2019,Bảo lãnh Seoul,GUARANTEE,29134,29134,29134,0,5184,-1767,0
 2019,AAA,HEALTH,38332,38332,38332,0,7817,7817,0
 2019,ABIC,HEALTH,1294613,1294613,1294590,23,253801,253801,0
 2019,AIG,HEALTH,81342,81342,77676,3666,30087,29008,1079
@@ -2955,6 +3008,7 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2020,UIC,FIRE_COMP,269993,269993,25768,244225,0,0,0
 2020,VASS,FIRE_COMP,12695,12695,6195,6500,253,141,112
 2020,VBI,FIRE_COMP,172095,172095,72556,99539,0,0,0
+2020,Bảo lãnh Seoul,GUARANTEE,31236,31236,31030,206,7538,4715,0
 2020,AAA,HEALTH,27841,27841,27841,0,3667,3667,0
 2020,ABIC,HEALTH,1372469,1372469,1372443,26,322828,322848,0
 2020,AIG,HEALTH,16992,16992,16197,795,10083,10083,0
@@ -3128,7 +3182,6 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2021,Bảo Long,AGRI,1166,27940,25122,2818,341,17217,0
 2021,Bảo Minh,AGRI,5225,5223,497,4726,0,1656,0
 2021,Bảo Việt,AGRI,8938,12895,1016,11879,2654,-128,3108
-2021,Bảo lãnh Seoul,AGRI,28374,28374,28374,0,0,0,0
 2021,GIC,AGRI,716,716,716,0,0,0,0
 2021,HDI,AGRI,10,10,10,0,0,0,0
 2021,PJICO,AGRI,37,455,455,0,0,4013,0
@@ -3265,6 +3318,8 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2021,UIC,FIRE_COMP,294420,294420,33942,260478,0,0,0
 2021,VASS,FIRE_COMP,16161,16161,9262,6899,806,442,364
 2021,VBI,FIRE_COMP,77635,77939,72663,5276,11140,12411,40
+2021,BIC,GUARANTEE,1464,1464,1464,0,0,0,0
+2021,Bảo lãnh Seoul,GUARANTEE,28374,28374,28374,0,0,0,0
 2021,AAA,HEALTH,24198,24198,24198,0,2451,2451,0
 2021,ABIC,HEALTH,1372456,1372456,1372457,-1,380113,380113,0
 2021,AIG,HEALTH,8459,8459,8043,416,775,775,0
@@ -3575,6 +3630,8 @@ year,company,line_code,direct_premium,gross_written_premium,net_premium,ceded_pr
 2022,UIC,FIRE_COMP,415992,415992,41594,374398,0,0,0
 2022,VASS,FIRE_COMP,17715,17715,7095,10620,820,-623,1443
 2022,VBI,FIRE_COMP,289162,289162,159716,129446,15849,15849,0
+2022,BIC,GUARANTEE,733,733,733,0,0,0,0
+2022,Bảo lãnh Seoul,GUARANTEE,36134,36134,36134,0,15376,2832,0
 2022,AAA,HEALTH,48800,48800,48744,56,3439,3439,0
 2022,ABIC,HEALTH,1498873,1498873,1435631,63242,496859,485853,10747
 2022,AIG,HEALTH,45932,45932,41479,4453,4173,4173,0
@@ -4797,18 +4854,18 @@ year,line_code,net_premium,earned_premium,net_claims,incurred_claims
 2024,AGRI,48300.0,45031.0,21621.0,23047.0
 2024,GUARANTEE,59912.0,31108.0,0.0,-7138.0
 2024,OTHER_DAMAGE,649070.0,505410.0,145371.0,129902.0
-2025,HEALTH,25053124.0,24653394.0,7515443.0,7398762.0
-2025,PROPERTY,2787083.0,2793191.0,923247.0,900215.0
-2025,CARGO,2147427.0,2132475.0,461350.0,498138.0
-2025,AVIATION,173363.0,140742.0,51175.0,45515.0
-2025,MOTOR,17953072.0,17083470.0,7883208.0,7516036.0
-2025,FIRE,4211678.0,3922334.0,1147357.0,1836590.0
-2025,HULL,1310705.0,1271449.0,609685.0,664281.0
-2025,LIABILITY,1218180.0,995104.0,117204.0,149447.0
-2025,CREDIT,645306.0,574020.0,10066.0,2.0
+2025,HEALTH,25053124.0,24653394.0,7515443.0,7481867.0
+2025,PROPERTY,2787083.0,2793191.0,923247.0,927009.0
+2025,CARGO,2147427.0,2132475.0,461350.0,548758.0
+2025,AVIATION,173363.0,140742.0,51175.0,50320.0
+2025,MOTOR,17953072.0,17083470.0,7883208.0,8706777.0
+2025,FIRE,4211678.0,3922334.0,1147357.0,1901873.0
+2025,HULL,1310705.0,1271449.0,609685.0,587825.0
+2025,LIABILITY,1218180.0,995104.0,117204.0,145729.0
+2025,CREDIT,645306.0,574020.0,10066.0,1119.0
 2025,AGRI,45265.0,51465.0,73377.0,73764.0
-2025,GUARANTEE,85929.0,46289.0,9319.0,15073.0
-2025,OTHER_DAMAGE,942861.0,919332.0,54666.0,47150.0
+2025,GUARANTEE,85929.0,46289.0,9319.0,27182.0
+2025,OTHER_DAMAGE,942861.0,919332.0,54666.0,36717.0
 2020,HEALTH,14814460.0,13801163.0,4595589.0,4685619.0
 2020,PROPERTY,2157777.0,2147362.0,473117.0,477708.0
 2020,CARGO,1489136.0,1544974.0,339248.0,332825.0
@@ -4845,6 +4902,133 @@ year,line_code,net_premium,earned_premium,net_claims,incurred_claims
 2021,BI,26514.0,35624.0,4255.0,3557.0
 2021,AGRI,61701.0,68671.0,24567.0,27306.0
 2021,GUARANTEE,1464.0,4927.0,3699.0,11244.0
+</script>
+<script type="text/csv" data-id="financials">
+year,company,nep,net_claims_incurred,commission,management_expense,uw_profit,operating_profit,profit_before_tax,equity,net_income
+2022,AAA,,,,94452.0,,,-39669.0,357717.0,-39669.0
+2022,ABIC,1884049.0,728371.0,552736.0,458672.0,144270.0,276270.0,276462.0,1392611.0,221798.0
+2022,AIG,68887.0,18474.0,-32655.0,52987.0,30082.0,55575.0,55706.0,643457.0,49944.0
+2022,BH LP Bank,,,,180334.0,,,132.0,910552.0,1164.0
+2022,BHV,79635.0,36440.0,908.0,49354.0,-7067.0,-1303.0,1351.0,518032.0,1351.0
+2022,BIC,2360658.0,781412.0,1021548.0,517890.0,38817.0,373105.0,373315.0,2601022.0,301890.0
+2022,BSH,2637635.0,1042650.0,1691058.0,131461.0,-227334.0,25500.0,26997.0,1221930.0,26015.0
+2022,Bảo Long,1020864.0,375957.0,407872.0,262839.0,-25805.0,110471.0,110115.0,747967.0,87844.0
+2022,Bảo Minh,4278490.0,1281860.0,2722223.0,138622.0,135785.0,328450.0,331475.0,2411138.0,281858.0
+2022,Bảo lãnh Seoul,35346.0,13122.0,849.0,21599.0,-224.0,29988.0,29993.0,719785.0,27882.0
+2022,Cathay,261727.0,47219.0,181641.0,56970.0,-23716.0,24227.0,24348.0,522224.0,18838.0
+2022,Chubb,,,,114310.0,,,,,
+2022,DBV,2037717.0,754121.0,1230695.0,256181.0,-203280.0,22021.0,22194.0,1073029.0,20758.0
+2022,Fubon,293825.0,105636.0,-24805.0,110475.0,8687.0,61220.0,61207.0,624580.0,48962.0
+2022,GIC,,,,337511.0,,,79391.0,801425.0,63083.0
+2022,HDI,,,,84091.0,,,106975.0,1972256.0,85415.0
+2022,Liberty,,,,224625.0,,,-5129.0,942134.0,-7045.0
+2022,MIC,2693732.0,1018969.0,1095309.0,542187.0,37267.0,198044.0,200308.0,1892499.0,159499.0
+2022,MSIG,490058.0,182500.0,122063.0,181078.0,4417.0,90716.0,90579.0,926252.0,72310.0
+2022,OPES,812710.0,26955.0,720808.0,76732.0,-11784.0,61414.0,65081.0,505333.0,51772.0
+2022,PJICO,2675108.0,1249311.0,754442.0,484437.0,186918.0,246900.0,252684.0,1680475.0,203726.0
+2022,PTI,4377316.0,2309233.0,2268522.0,243364.0,-443802.0,-340771.0,-339943.0,1818523.0,-343815.0
+2022,PVI,,,,474682.0,,,679973.0,3596448.0,546239.0
+2022,Phú Hưng,,,,27611.0,,,15471.0,362560.0,15471.0
+2022,QBE,336773.0,68891.0,115571.0,55892.0,96420.0,113273.0,113306.0,525904.0,86815.0
+2022,Samsung Vina,60980.0,2307.0,-179007.0,107247.0,130433.0,198783.0,199173.0,1352960.0,159134.0
+2022,TMIV,299315.0,121197.0,-64363.0,142612.0,99867.0,153132.0,153211.0,587522.0,121731.0
+2022,UIC,243727.0,112583.0,-68428.0,101937.0,97635.0,168612.0,168736.0,722460.0,134994.0
+2022,VASS,417218.0,84568.0,282530.0,106633.0,-26292.0,-32992.0,1141.0,345519.0,785.0
+2022,VBI,,,,546416.0,,,253786.0,1492794.0,202564.0
+2023,AAA,,,,85122.0,,,-17603.0,362403.0,-17603.0
+2023,ABIC,1947645.0,673254.0,557458.0,581251.0,716933.0,308220.0,308067.0,1532182.0,246312.0
+2023,AIG,99757.0,27541.0,-16610.0,77798.0,88826.0,58957.0,61785.0,692635.0,49179.0
+2023,BH LP Bank,,,,210962.0,130700.0,216673.0,3489.0,627616.0,3455.0
+2023,BHV,118538.0,67683.0,14212.0,70418.0,36643.0,-14563.0,2101.0,519345.0,1313.0
+2023,BIC,3295771.0,893110.0,1542678.0,686345.0,859983.0,557223.0,557903.0,2783989.0,442568.0
+2023,BSH,2142978.0,1157685.0,1017755.0,155312.0,-32463.0,-3145.0,8022.0,1228428.0,7793.0
+2023,Bảo Long,1128343.0,420596.0,472068.0,224743.0,235680.0,110779.0,111019.0,836904.0,88937.0
+2023,Bảo Minh,4525500.0,1555147.0,2713111.0,174821.0,257242.0,370646.0,376227.0,2642870.0,328994.0
+2023,Bảo lãnh Seoul,34087.0,-12111.0,472.0,22040.0,45726.0,70317.0,70400.0,771288.0,51503.0
+2023,Cathay,286611.0,61452.0,191904.0,64006.0,33254.0,24794.0,24907.0,540554.0,18331.0
+2023,Chubb,218027.0,45933.0,31559.0,133865.0,140535.0,40227.0,40113.0,412237.0,31778.0
+2023,DBV,1513199.0,580957.0,799048.0,284200.0,133194.0,34606.0,32996.0,1102869.0,24623.0
+2023,Fubon,304736.0,96301.0,-24939.0,118863.0,136293.0,88597.0,88667.0,625314.0,70735.0
+2023,GIC,,,,316287.0,319771.0,89373.0,94211.0,875366.0,73940.0
+2023,HDI,,,,66157.0,,,158755.0,1849157.0,126901.0
+2023,Liberty,571682.0,246790.0,145867.0,221763.0,179025.0,39757.0,40122.0,972669.0,30535.0
+2023,MIC,2319970.0,857767.0,898616.0,508964.0,563587.0,348995.0,352122.0,2081258.0,280555.0
+2023,MSIG,760153.0,162229.0,238288.0,212941.0,359637.0,285660.0,285327.0,1099813.0,227794.0
+2023,OPES,615541.0,11165.0,465327.0,88006.0,139050.0,156190.0,156218.0,629741.0,124408.0
+2023,PJICO,2757256.0,1344666.0,681858.0,566968.0,730732.0,268859.0,283677.0,1864622.0,229086.0
+2023,PTI,4176599.0,2224429.0,1642482.0,198163.0,309688.0,312125.0,320212.0,2071629.0,253105.0
+2023,PVI,4492941.0,1876213.0,1786707.0,528229.0,830021.0,793693.0,794991.0,3709503.0,635982.0
+2023,Phú Hưng,13723.0,2971.0,-9241.0,40682.0,19993.0,7779.0,7666.0,368883.0,6323.0
+2023,QBE,332696.0,53734.0,110458.0,51679.0,168503.0,157483.0,157483.0,615857.0,125353.0
+2023,Samsung Vina,59305.0,22792.0,-172040.0,112496.0,208553.0,196080.0,196108.0,1449450.0,156656.0
+2023,TIC,,,,40174.0,14505.0,37505.0,1888.0,304386.0,1888.0
+2023,TMIV,308417.0,146137.0,-67547.0,152715.0,229826.0,159115.0,159684.0,616839.0,128245.0
+2023,UIC,264379.0,110460.0,-79462.0,108633.0,233381.0,217744.0,217808.0,628314.0,174420.0
+2023,VASS,447460.0,66741.0,272156.0,97097.0,108362.0,-1012.0,1013.0,346044.0,525.0
+2023,VBI,,,,636092.0,785924.0,1000143.0,363908.0,1724927.0,291224.0
+2024,ABIC,2053277.0,743496.0,616351.0,588722.0,694430.0,255532.0,256144.0,1540817.0,204717.0
+2024,AIG,100005.0,25439.0,-21088.0,62749.0,95654.0,76069.0,76126.0,752969.0,60333.0
+2024,BH LP Bank,,,,191370.0,191567.0,21433.0,23309.0,645206.0,17590.0
+2024,BHV,,,,66683.0,-49307.0,,2150.0,520563.0,1218.0
+2024,BIC,3913432.0,949134.0,1813376.0,890415.0,1150922.0,645167.0,645184.0,2950388.0,499250.0
+2024,BSH,2622696.0,1299496.0,1379639.0,159327.0,-56439.0,8570.0,11016.0,1235919.0,8920.0
+2024,Bảo Long,151582.0,470100.0,461727.0,233449.0,219755.0,81293.0,82076.0,900230.0,64581.0
+2024,Bảo Minh,4879889.0,1653806.0,2973406.0,199049.0,252677.0,270156.0,272734.0,2787543.0,237674.0
+2024,Bảo Việt,6993972.0,3603354.0,1982605.0,1373703.0,1408013.0,342190.0,363207.0,3393960.0,297571.0
+2024,Bảo lãnh Seoul,29354.0,9300.0,420.0,23464.0,34331.0,58204.0,59204.0,818515.0,47227.0
+2024,Cathay,310401.0,66903.0,207792.0,72884.0,35706.0,17752.0,18408.0,554797.0,14243.0
+2024,Chubb,207877.0,26779.0,39954.0,164396.0,141144.0,-2736.0,-2612.0,409624.0,-2612.0
+2024,DBV,1708794.0,788909.0,737275.0,312788.0,182610.0,15858.0,15517.0,1108073.0,11533.0
+2024,Fubon,291921.0,117593.0,-14921.0,125752.0,95157.0,21874.0,22001.0,572974.0,17659.0
+2024,GIC,,,,324008.0,323932.0,64228.0,53259.0,899710.0,38294.0
+2024,Liberty,614153.0,297376.0,164860.0,215609.0,151917.0,-2733.0,2288.0,972050.0,-620.0
+2024,MIC,2326639.0,738230.0,1043037.0,543855.0,545372.0,308136.0,308136.0,2130260.0,238506.0
+2024,MSIG,732922.0,210883.0,161706.0,234509.0,360333.0,239176.0,239230.0,1190225.0,190641.0
+2024,OPES,1628870.0,107055.0,1122263.0,94138.0,399551.0,462734.0,473836.0,1503877.0,378613.0
+2024,PJICO,2922177.0,1396585.0,694059.0,655794.0,815653.0,271558.0,291191.0,1970381.0,232241.0
+2024,PTI,3325454.0,1671419.0,1212950.0,199127.0,441086.0,391416.0,400408.0,2391495.0,318865.0
+2024,PVI,5354707.0,2348602.0,2235180.0,521030.0,770925.0,759187.0,762862.0,4360624.0,599395.0
+2024,Phú Hưng,16294.0,2997.0,-6313.0,48742.0,19610.0,-18999.0,-19126.0,349758.0,-19126.0
+2024,QBE,307285.0,53393.0,106272.0,66121.0,147620.0,102335.0,102338.0,633716.0,81609.0
+2024,Samsung Vina,65999.0,49455.0,-175185.0,118504.0,191729.0,165808.0,166227.0,1513881.0,132578.0
+2024,TIC,225665.0,106346.0,-6857.0,131014.0,66514.0,-34658.0,1923.0,306309.0,1923.0
+2024,TMIV,330485.0,146953.0,-61135.0,153898.0,244667.0,153273.0,153267.0,636996.0,122547.0
+2024,UIC,242311.0,111753.0,-62005.0,115080.0,192563.0,152920.0,153225.0,777000.0,122588.0
+2024,VASS,474352.0,42915.0,355355.0,51432.0,76082.0,11492.0,2852.0,346437.0,393.0
+2024,VBI,3331128.0,820555.0,1251399.0,733036.0,825370.0,365226.0,365169.0,1932455.0,290502.0
+2025,AAA,0.0,329929.0,,,,,,0.0,
+2025,ABIC,2280105.0,784862.0,737429.0,616208.0,779292.0,316355.0,318839.0,1757172.0,254308.0
+2025,AIG,57831.0,19826.0,-39293.0,101306.0,82263.0,18473.0,31424.0,777261.0,24292.0
+2025,BH LP Bank,973295.0,323028.0,,56394.0,57345.0,38288.0,37896.0,659271.0,28470.0
+2025,BHV,194033.0,189157.0,,,,,,522378.0,
+2025,BIC,3844710.0,1117241.0,1780940.0,762200.0,907225.0,650096.0,648440.0,3232736.0,530968.0
+2025,BSH,2176660.0,1190575.0,986027.0,167885.0,26691.0,28204.0,25108.0,1246063.0,10144.0
+2025,Bảo Long,1187231.0,468461.0,495227.0,232707.0,211340.0,42891.0,41859.0,928605.0,31604.0
+2025,Bảo Minh,5059341.0,1550966.0,3171656.0,231746.0,325881.0,297459.0,302258.0,2927251.0,257195.0
+2025,Bảo Việt,7514373.0,3706598.0,2229164.0,1489581.0,1513300.0,347357.0,374249.0,3487982.0,300338.0
+2025,Bảo lãnh Seoul,44824.0,29976.0,1434.0,39298.0,22987.0,20918.0,20918.0,832928.0,14433.0
+2025,Cathay,294518.0,59296.0,200314.0,78137.0,31506.0,5295.0,5546.0,565403.0,10605.0
+2025,Chubb,237772.0,54792.0,36674.0,159928.0,137910.0,6591.0,7284.0,415505.0,5881.0
+2025,DBV,2724120.0,1000429.0,989478.0,445305.0,333828.0,41792.0,40899.0,1140971.0,32899.0
+2025,Fubon,200890.0,115180.0,-20308.0,128776.0,98925.0,20337.0,20388.0,554418.0,16445.0
+2025,GIC,1055599.0,63939.0,,279341.0,276331.0,65659.0,63722.0,944353.0,44642.0
+2025,HDI,609728.0,61420.0,,,,,,1960143.0,
+2025,Liberty,615860.0,321374.0,156010.0,241591.0,135698.0,-45569.0,-543.0,934627.0,-37423.0
+2025,MIC,1947845.0,929770.0,1156975.0,570408.0,609501.0,410307.0,408814.0,2627724.0,324883.0
+2025,MSIG,910739.0,439454.0,264460.0,254346.0,206825.0,67391.0,68253.0,1052916.0,54170.0
+2025,OPES,2620427.0,97161.0,1900301.0,125060.0,594440.0,643056.0,637667.0,2426840.0,496963.0
+2025,PJICO,3151320.0,1568150.0,740335.0,669080.0,838591.0,275562.0,306122.0,1953203.0,245549.0
+2025,PTI,2874851.0,1128637.0,1273804.0,199167.0,445185.0,355157.0,361047.0,2655301.0,279750.0
+2025,PVI,6212373.0,2504296.0,,,,,,5033810.0,
+2025,Phú Hưng,17059.0,1409.0,-7363.0,53262.0,22837.0,-11197.0,-11367.0,338390.0,-11367.0
+2025,QBE,251588.0,112110.0,92935.0,73785.0,46419.0,4217.0,15857.0,610681.0,11965.0
+2025,Samsung Vina,57602.0,37785.0,-151462.0,130699.0,169505.0,131506.0,131520.0,1564743.0,104817.0
+2025,TCGI,211001.0,117552.0,87215.0,59681.0,2343.0,-13301.0,-13305.0,486695.0,-13305.0
+2025,TIC,771962.0,523270.0,118490.0,187903.0,131185.0,-21691.0,3325.0,1109634.0,3325.0
+2025,TMIV,379101.0,151159.0,-54613.0,170076.0,282555.0,182867.0,180897.0,656428.0,142583.0
+2025,UIC,239439.0,105208.0,-51658.0,126491.0,185890.0,129957.0,128058.0,757567.0,102461.0
+2025,VASS,616247.0,58076.0,,,,,,347331.0,
+2025,VBI,3924149.0,1374489.0,1567601.0,772326.0,941301.0,450376.0,450056.0,2195582.0,357390.0
 </script>
 <script type="text/csv" data-id="solvency">
 year,company,equity,total_assets,solvency_margin,min_solvency_margin,solvency_ratio_end
@@ -5014,7 +5198,7 @@ dash.calc('kpi', {
 dash.calc('rank_tbl', {
   inputs: ['company_year'],
   title: 'Xếp hạng doanh nghiệp',
-  description: 'Doanh nghiệp xếp theo phí bảo hiểm gốc năm đang chọn, kèm thị phần, tăng trưởng, giữ lại và tỷ lệ bồi thường gốc.',
+  description: 'Doanh nghiệp xếp theo phí bảo hiểm gốc năm đang chọn, kèm thị phần, tăng trưởng, giữ lại và tỷ lệ bồi thường thực chi gốc.',
   fn: (company_year) => {
     const y = +dash.params().year;
     const cur = company_year.filter((r) => +r.year === y && (U.N(r.direct_premium) > 0 || U.N(r.gross_written_premium) > 0));
@@ -5104,7 +5288,7 @@ dash.calc('line_rank', {
 
 dash.calc('heat', {
   inputs: ['company_line', 'lines'],
-  title: 'Tỷ lệ bồi thường gốc: doanh nghiệp × nghiệp vụ',
+  title: 'Tỷ lệ bồi thường thực chi gốc: doanh nghiệp × nghiệp vụ',
   description: 'Bồi thường gốc / phí gốc của từng doanh nghiệp ở từng nghiệp vụ cấp 1, năm đang chọn.',
   fn: (company_line, lines) => {
     const y = +dash.params().year;
@@ -5262,10 +5446,10 @@ window.I = (function () {
     failed: ['Không tải được dữ liệu', 'Failed to load'], bn: ['tỷ đồng', 'VND bn'], bn_s: ['tỷ', 'bn'],
     dwp: ['Phí gốc', 'Direct premium'], nwp: ['Phí giữ lại', 'Net premium'], dc: ['Bồi thường gốc', 'Direct claims'],
     share: ['Thị phần', 'Market share'], mixshare: ['Tỷ trọng', 'Share of market'], growth: ['Tăng trưởng', 'Growth'],
-    lr: ['Tỷ lệ BT gốc', 'Direct loss ratio'], lr_net: ['BT giữ lại', 'Net loss ratio'], lr_dir_s: ['BT gốc', 'Direct LR'],
+    lr: ['Tỷ lệ BT thực chi gốc', 'Direct paid loss ratio'], lr_net: ['BT thực chi giữ lại', 'Net paid loss ratio'], lr_dir_s: ['BT thực chi gốc', 'Direct paid LR'],
     ret: ['Giữ lại', 'Retention'], ced_ovs: ['Nhượng ngoài nước', 'Ceded overseas'], rank: ['Hạng', 'Rank'],
     assumed: ['Nhận tái', 'Assumed'], ceded: ['Nhượng tái', 'Ceded'], market: ['Thị trường', 'Market'],
-    x_share: ['Thị phần phí gốc', 'Share of direct premium'], y_lr: ['Tỷ lệ BT gốc', 'Direct loss ratio'],
+    x_share: ['Thị phần phí gốc', 'Share of direct premium'], y_lr: ['Tỷ lệ BT thực chi gốc', 'Direct paid loss ratio'],
     a_trend: ['Phí gốc, phí giữ lại và bồi thường gốc toàn thị trường theo năm', 'Market direct premium, net premium and direct claims by year'],
     a_growth: ['Tăng trưởng phí gốc toàn thị trường theo năm', 'Market direct premium growth by year'],
     a_mix: ['Tỷ trọng phí gốc theo nghiệp vụ', 'Share of direct premium by line'],
@@ -5273,9 +5457,9 @@ window.I = (function () {
     a_conc: ['Thị phần 5 doanh nghiệp lớn nhất theo năm', 'Top-5 market share by year'],
     a_line: ['Phí và bồi thường của nghiệp vụ theo năm', 'Line premium and claims by year'],
     a_linetop: ['Thị phần trong nghiệp vụ', 'Market share within the line'],
-    a_lrline: ['Tỷ lệ bồi thường gốc theo nghiệp vụ', 'Direct loss ratio by line'],
-    a_scatter: ['Thị phần và tỷ lệ bồi thường gốc của các doanh nghiệp', 'Market share and direct loss ratio by insurer'],
-    a_heat: ['Tỷ lệ bồi thường gốc theo doanh nghiệp và nghiệp vụ', 'Direct loss ratio by insurer and line'],
+    a_lrline: ['Tỷ lệ bồi thường thực chi gốc theo nghiệp vụ', 'Direct paid loss ratio by line'],
+    a_scatter: ['Thị phần và tỷ lệ bồi thường thực chi gốc của các doanh nghiệp', 'Market share and direct paid loss ratio by insurer'],
+    a_heat: ['Tỷ lệ bồi thường thực chi gốc theo doanh nghiệp và nghiệp vụ', 'Direct paid loss ratio by insurer and line'],
     a_flow: ['Phí gốc cộng nhận tái trừ nhượng tái thành phí giữ lại', 'Direct premium plus assumed minus ceded equals net premium'],
     a_ret: ['Tỷ lệ giữ lại và tỷ trọng nhượng ra nước ngoài theo năm', 'Retention ratio and overseas cession share by year'],
     a_retline: ['Tỷ lệ giữ lại theo nghiệp vụ', 'Retention ratio by line'],
@@ -5769,6 +5953,203 @@ window.H = (function () {
     H.line(el, { years: tr.map((r) => r.year), fmt: (v) => (F.ok(v) ? '#' + v : '—'), invert: true, label: t('a_profrank'), series: [
       { name: t('rank'), values: series(tr, 'year', 'rank') }] });
   });
+})();
+
+</script>
+<script>
+// Tab Hiệu quả kinh doanh: chỉ tiêu từ báo cáo tài chính công bố (2022–2025)
+(function () {
+  const P = () => dash.params();
+  const L = { // nhãn song ngữ riêng của tab này
+    lr: ['Tỷ lệ tổn thất', 'Loss ratio'], cr: ['Tỷ lệ hoa hồng', 'Commission ratio'], me: ['Tỷ lệ chi phí QL', 'Expense ratio'],
+    cor: ['Combined ratio', 'Combined ratio'], nep: ['Phí thực hưởng', 'NEP'], bn: ['tỷ', 'bn'], none: ['Không có dữ liệu BCTC', 'No financial data'],
+    a_trend: ['Combined ratio toàn thị trường theo năm, tách theo thành phần', 'Market combined ratio by year, by component'],
+    a_cos: ['Combined ratio theo doanh nghiệp, tách theo thành phần', 'Combined ratio by insurer, by component'],
+    n: ['DN có đủ số liệu', 'insurers with full data'],
+  };
+  const t = (k) => L[k][I.lang() === 'en' ? 1 : 0];
+  const SEG = [{ k: 'loss_ratio', l: 'lr', c: 'var(--c1)' }, { k: 'comm_ratio', l: 'cr', c: 'var(--c2)' }, { k: 'me_ratio', l: 'me', c: 'var(--c3)' }];
+
+  // ---- tính toán
+  const has = (r, k) => r[k] !== null && r[k] !== undefined && r[k] !== '';
+  function agg(rows) {
+    const full = rows.filter((r) => U.N(r.nep) > 0 && has(r, 'net_claims_incurred') && has(r, 'commission') && has(r, 'management_expense'));
+    const s = (rs, k) => rs.reduce((a, r) => a + U.N(r[k]), 0);
+    const nep = s(full, 'nep');
+    const withNi = rows.filter((r) => has(r, 'net_income') && U.N(r.equity) > 0);
+    return {
+      n: full.length, nep: U.ty0(nep),
+      loss_ratio: U.pct(s(full, 'net_claims_incurred'), nep), comm_ratio: U.pct(s(full, 'commission'), nep),
+      me_ratio: U.pct(s(full, 'management_expense'), nep),
+      combined: U.pct(s(full, 'net_claims_incurred') + s(full, 'commission') + s(full, 'management_expense'), nep),
+      pbt: U.ty0(s(rows.filter((r) => has(r, 'profit_before_tax')), 'profit_before_tax')),
+      net_income: U.ty0(s(withNi, 'net_income')), roe: U.pct(s(withNi, 'net_income'), s(withNi, 'equity')),
+    };
+  }
+  dash.calc('perf_mkt', {
+    inputs: ['financials', 'company_year'],
+    title: 'Hiệu quả kinh doanh toàn thị trường',
+    description: 'Cộng các DN có đủ số liệu BCTC mỗi năm: tỷ lệ tổn thất, hoa hồng, chi phí QL (trên phí thực hưởng), combined ratio, LNTT, ROE.',
+    fn: (financials, company_year) => {
+      const years = [...new Set(financials.map((r) => +r.year))].sort();
+      return years.map((y) => {
+        const rows = financials.filter((r) => +r.year === y);
+        const a = agg(rows);
+        const cov = new Set(rows.filter((r) => U.N(r.nep) > 0 && has(r, 'commission') && has(r, 'management_expense')).map((r) => r.company));
+        const cyy = company_year.filter((r) => +r.year === y);
+        const tot = cyy.reduce((s, r) => s + U.N(r.net_premium), 0);
+        const inn = cyy.filter((r) => cov.has(r.company)).reduce((s, r) => s + U.N(r.net_premium), 0);
+        return { year: y, ...a, coverage: U.pct(inn, tot) };
+      });
+    },
+  });
+  dash.calc('perf_kpi', { inputs: ['perf_mkt'], title: 'Năm đang chọn', fn: (perf_mkt) => (perf_mkt || []).filter((r) => r.year === +dash.params().year) });
+  dash.calc('perf_tbl', {
+    inputs: ['financials'],
+    title: 'Hiệu quả kinh doanh theo doanh nghiệp',
+    description: 'Năm đang chọn: phí thực hưởng, tỷ lệ tổn thất/hoa hồng/chi phí trên phí thực hưởng, combined ratio, LN, ROE = LN ròng / vốn chủ cuối năm.',
+    fn: (financials) => {
+      const y = +dash.params().year;
+      return financials.filter((r) => +r.year === y && U.N(r.nep) > 0).map((r) => {
+        const nep = U.N(r.nep);
+        const full = has(r, 'net_claims_incurred') && has(r, 'commission') && has(r, 'management_expense');
+        return {
+          company: r.company, nep: U.ty0(nep),
+          loss_ratio: has(r, 'net_claims_incurred') ? U.pct(U.N(r.net_claims_incurred), nep) : null,
+          comm_ratio: has(r, 'commission') ? U.pct(U.N(r.commission), nep) : null,
+          me_ratio: has(r, 'management_expense') ? U.pct(U.N(r.management_expense), nep) : null,
+          combined: full ? U.pct(U.N(r.net_claims_incurred) + U.N(r.commission) + U.N(r.management_expense), nep) : null,
+          pbt: has(r, 'profit_before_tax') ? U.ty0(U.N(r.profit_before_tax)) : null,
+          net_income: has(r, 'net_income') ? U.ty0(U.N(r.net_income)) : null,
+          roe: has(r, 'net_income') && U.N(r.equity) > 0 ? U.pct(U.N(r.net_income), U.N(r.equity)) : null,
+        };
+      }).sort((a, b) => b.nep - a.nep);
+    },
+  });
+  dash.calc('perf_peer', {
+    inputs: ['financials', 'company_year'],
+    title: 'So sánh hiệu quả với nhóm',
+    fn: (financials, company_year) => {
+      const p = dash.params(), y = +p.year;
+      const flag = new Map(company_year.filter((r) => +r.year === y).map((r) => [r.company, r]));
+      const rows = financials.filter((r) => +r.year === y);
+      const g = [
+        { entity: p.company, f: (r) => r.company === p.company },
+        { entity: 'Nhóm Nhật (UIC, TMIV, MSIG)', f: (r) => +(flag.get(r.company) || {}).peer_japan === 1 },
+        { entity: 'Nhóm FDI', f: (r) => +(flag.get(r.company) || {}).is_fdi === 1 },
+        { entity: 'Toàn thị trường', f: () => true },
+      ];
+      return g.map((x) => ({ entity: x.entity, ...agg(rows.filter(x.f)) }));
+    },
+  });
+
+  // ---- vẽ
+  const st = (...ids) => (ids.every((i) => dash.data(i).status === 'ok') ? 'ok' : 'loading');
+  const rows = (id) => dash.data(id).data || [];
+
+  function tip(el) {
+    const d = document.createElement('div'); d.className = 'vn-tip'; d.hidden = true; el.appendChild(d);
+    return {
+      show(ev, lines) {
+        d.replaceChildren(...lines.map((l, i) => { const x = document.createElement('div'); if (!i) x.className = 'vn-tip-h'; x.textContent = l; return x; }));
+        d.hidden = false;
+        const b = el.getBoundingClientRect();
+        let x = ev.clientX - b.left + 12; if (x + d.offsetWidth > b.width) x = Math.max(0, ev.clientX - b.left - d.offsetWidth - 12);
+        d.style.left = x + 'px'; d.style.top = (ev.clientY - b.top + 12) + 'px';
+      },
+      hide() { d.hidden = true; },
+    };
+  }
+  function stacks(r) { // dựng đoạn dương từ 0 lên, đoạn âm từ 0 xuống
+    let pos = 0, neg = 0;
+    return SEG.map((s) => { const v = +r[s.k] || 0; const a = v >= 0 ? pos : neg + v, b = v >= 0 ? pos + v : neg; if (v >= 0) pos += v; else neg += v; return { ...s, v, a, b }; });
+  }
+  function legend(el) {
+    const lg = document.createElement('div'); lg.className = 'vn-legend';
+    SEG.forEach((s) => { const sp = document.createElement('span'); const i = document.createElement('i'); i.className = 'vn-sw'; i.style.background = s.c; sp.append(i, t(s.l)); lg.appendChild(sp); });
+    el.appendChild(lg);
+  }
+
+  function trend(el, data) {
+    el.replaceChildren();
+    if (!data.length) return H.placeholder(el, t('none'));
+    const W = Math.max(280, el.clientWidth || 600), Hh = 240, ml = 40;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${Hh}`).attr('width', '100%').attr('role', 'img').attr('aria-label', t('a_trend'));
+    const x = d3.scaleBand().domain(data.map((d) => d.year)).range([ml, W - 10]).padding(0.35);
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(data, (d) => d3.min(stacks(d), (s) => s.a))), Math.max(110, d3.max(data, (d) => d.combined) * 1.1)]).nice().range([Hh - 24, 14]);
+    svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', ml).attr('x2', W - 10).attr('y1', y).attr('y2', y).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('class', 'vn-ax').attr('x', ml - 6).attr('y', (v) => y(v) + 4).attr('text-anchor', 'end').text((v) => v + '%');
+    svg.append('line').attr('x1', ml).attr('x2', W - 10).attr('y1', y(100)).attr('y2', y(100)).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    svg.append('text').attr('class', 'vn-ax').attr('x', W - 12).attr('y', y(100) - 4).attr('text-anchor', 'end').text('100%');
+    const tp = tip(el), sel = +P().year;
+    data.forEach((d) => {
+      const g = svg.append('g');
+      stacks(d).forEach((s) => g.append('rect').attr('x', x(d.year)).attr('width', x.bandwidth()).attr('y', y(s.b)).attr('height', Math.max(0, y(s.a) - y(s.b))).style('fill', s.c).style('opacity', d.year === sel ? 1 : 0.55));
+      g.append('text').attr('class', 'vn-ax vn-ax-strong').attr('x', x(d.year) + x.bandwidth() / 2).attr('y', y(Math.max(d.combined, 0)) - 5).attr('text-anchor', 'middle').text(F.p1(d.combined));
+      g.append('text').attr('class', 'vn-ax').attr('x', x(d.year) + x.bandwidth() / 2).attr('y', Hh - 6).attr('text-anchor', 'middle').text(d.year);
+      g.append('rect').attr('x', x(d.year)).attr('width', x.bandwidth()).attr('y', 0).attr('height', Hh).attr('fill', 'transparent')
+        .on('mousemove', (ev) => tp.show(ev, [String(d.year), `${t('cor')}: ${F.p1(d.combined)}`, ...SEG.map((s) => `${t(s.l)}: ${F.p1(d[s.k])}`), `${d.n} ${t('n')}`]))
+        .on('mouseleave', () => tp.hide());
+    });
+    legend(el);
+  }
+
+  function companies(el, data) {
+    el.replaceChildren();
+    const rs = data.filter((r) => F.ok(r.combined)).sort((a, b) => a.combined - b.combined);
+    if (!rs.length) return H.placeholder(el, t('none'));
+    const W = Math.max(320, el.clientWidth || 700), rh = 22, Hh = rs.length * rh + 30;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${Hh}`).attr('width', '100%').attr('role', 'img').attr('aria-label', t('a_cos'));
+    const ml = 110, mr = 56;
+    const lo = Math.max(-60, Math.min(0, d3.min(rs, (r) => d3.min(stacks(r), (s) => s.a)))), hi = Math.max(110, Math.min(200, d3.max(rs, (r) => d3.max(stacks(r), (s) => s.b))));
+    const x = d3.scaleLinear().domain([lo, hi]).range([ml, W - mr]).clamp(true);
+    svg.append('g').selectAll('line').data(x.ticks(6)).join('line').attr('x1', x).attr('x2', x).attr('y1', 18).attr('y2', Hh).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(x.ticks(6)).join('text').attr('class', 'vn-ax').attr('x', x).attr('y', 12).attr('text-anchor', 'middle').text((v) => v + '%');
+    const tp = tip(el), c = P().company;
+    rs.forEach((r, i) => {
+      const yy = 22 + i * rh, g = svg.append('g');
+      g.append('text').attr('class', 'vn-ax vn-ax-strong').attr('x', ml - 8).attr('y', yy + rh / 2 + 2).attr('text-anchor', 'end').style('font-weight', r.company === c ? 700 : 400).text(r.company);
+      stacks(r).forEach((s) => g.append('rect').attr('x', x(s.a)).attr('width', Math.max(0, x(s.b) - x(s.a))).attr('y', yy + 3).attr('height', rh - 7).style('fill', s.c).style('opacity', r.company === c || !c ? 1 : 0.8));
+      g.append('text').attr('class', 'vn-ax').attr('x', x(Math.min(hi, d3.max(stacks(r), (q) => q.b))) + 5).attr('y', yy + rh / 2 + 2).style('fill', r.combined > 100 ? 'var(--color-bad)' : null).text(F.p1(r.combined));
+      g.append('rect').attr('x', 0).attr('width', W).attr('y', yy).attr('height', rh).attr('fill', 'transparent')
+        .on('mousemove', (ev) => tp.show(ev, [r.company, `${t('cor')}: ${F.p1(r.combined)}`, ...SEG.map((s) => `${t(s.l)}: ${F.p1(r[s.k])}`), `${t('nep')}: ${F.n0(r.nep)} ${t('bn')}`]))
+        .on('mouseleave', () => tp.hide());
+    });
+    svg.append('line').attr('x1', x(100)).attr('x2', x(100)).attr('y1', 18).attr('y2', Hh).attr('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '4 4');
+    legend(el);
+  }
+
+  dash.draw('perf_none', () => {
+    const k = dash.data('perf_kpi');
+    const empty = k.status === 'ok' && !(k.data || []).length;
+    document.querySelectorAll('.perf-none').forEach((e) => { e.hidden = !empty; });
+    document.querySelectorAll('.perf-body').forEach((e) => { e.hidden = empty; });
+  });
+  dash.draw('c_perf_trend', (el) => { if (st('perf_mkt') !== 'ok') return; trend(el, rows('perf_mkt')); });
+  dash.draw('c_perf_cos', (el) => { if (st('perf_tbl') !== 'ok') return; companies(el, rows('perf_tbl')); });
+  function table(name, src, cols) {
+    dash.draw(name, (tb) => {
+      if (st(src) !== 'ok') return tb.replaceChildren();
+      const c = P().company;
+      tb.replaceChildren(...rows(src).map((r) => {
+        const tr = document.createElement('tr');
+        if (r.company === c || r.entity === c) tr.className = 'hl';
+        cols.forEach((col) => {
+          const td = document.createElement('td'); if (col.l) td.className = 'l';
+          const v = r[col.f];
+          td.textContent = col.fmt ? col.fmt(v) : col.tr ? I.name(v, v) : v ?? '—';
+          if (col.bad && F.ok(v) && v > col.bad) td.classList.add('vn-bad');
+          if (col.neg && F.ok(v) && v < 0) td.classList.add('vn-bad');
+          tr.appendChild(td);
+        });
+        return tr;
+      }));
+    });
+  }
+  const pc = [{ f: 'loss_ratio', fmt: F.p1 }, { f: 'comm_ratio', fmt: F.p1 }, { f: 'me_ratio', fmt: F.p1 }, { f: 'combined', fmt: F.p1, bad: 100 },
+    { f: 'pbt', fmt: F.n0, neg: 1 }, { f: 'net_income', fmt: F.n0, neg: 1 }, { f: 'roe', fmt: F.p1, neg: 1 }];
+  table('perf_rows', 'perf_tbl', [{ f: 'company', l: 1 }, { f: 'nep', fmt: F.n0 }, ...pc]);
+  table('perf_peer_rows', 'perf_peer', [{ f: 'entity', l: 1, tr: 1 }, { f: 'n', fmt: F.n0 }, ...pc]);
 })();
 
 </script>
